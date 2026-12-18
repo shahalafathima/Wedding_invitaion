@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shahabas & Ayisha | 09 . 01 . 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#FDF8F0;color:#3E4A3D;font-family:'Jost',sans-serif;overflow-x:hidden}
+h1,h2{font-family:'Great Vibes',cursive;font-weight:400}
+.serif{font-family:'Cormorant Garamond',serif}
+.center{text-align:center}
+section{padding:50px 22px;max-width:520px;margin:auto;position:relative}
+.divider{width:60px;height:1px;background:#C5A880;margin:18px auto}
+.badge{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:#8A9A7B}
+.cover{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:linear-gradient(#FDF8F0,#F3EAD9);padding:30px 22px}
+.cover small{letter-spacing:5px;font-size:11px;color:#8A9A7B}
+.cover h1{font-size:68px;line-height:0.9;color:#4A5D43;margin:18px 0 8px}
+.cover h1 span{font-size:42px;color:#C98A8A;display:block;margin:4px 0}
+.date-box{border:1px solid #C5A880;padding:14px 28px;margin:24px 0;font-family:'Cormorant Garamond',serif;letter-spacing:3px;font-size:18px}
+.btn{background:#7A8B6F;color:#fff;border:none;padding:15px 32px;border-radius:50px;font-size:14px;letter-spacing:2px;cursor:pointer;box-shadow:0 8px 20px rgba(122,139,111,.35)}
+.btn-outline{background:transparent;color:#7A8B6F;border:1px solid #7A8B6F;padding:13px 28px;border-radius:50px;letter-spacing:2px;cursor:pointer;text-decoration:none;display:inline-block;font-size:13px}
+.card{background:#fff;border:1px solid #EDE3D3;border-radius:22px;padding:32px 22px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.05);margin:20px 0}
+.couple-names{font-size:52px;line-height:1;color:#4A5D43}
+.couple-names i{font-family:'Cormorant Garamond',serif;font-size:24px;color:#C98A8A}
+.parents{font-size:13px;letter-spacing:1px;color:#7A7A7A;line-height:1.8;margin-top:10px}
+.count{display:flex;gap:10px;justify-content:center;margin:20px 0}
+.count div{background:#7A8B6F;color:#fff;width:68px;padding:14px 0;border-radius:14px}
+.count div b{font-size:24px;display:block;font-family:'Cormorant Garamond',serif}
+.count div span{font-size:10px;letter-spacing:2px}
+.dua{background:#7A8B6F;color:#fff;border-radius:22px;padding:34px 24px;text-align:center}
+.dua p{font-family:'Cormorant Garamond',serif;font-size:21px;line-height:1.6}
+.venue{font-size:18px;line-height:1.7}
+.music{position:fixed;bottom:18px;right:18px;z-index:99;width:48px;height:48px;border-radius:50%;background:#7A8B6F;color:#fff;border:none;font-size:20px;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.2);display:none}
+.flower{font-size:32px;letter-spacing:6px}
+.hidden{display:none}
+input{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin:8px 0;font-family:'Jost',sans-serif}
+</style>
+</head>
+<body>
+
+<audio id="song" loop preload="auto">
+  <source src="https://cdn.pixabay.com/audio/2023/09/26/audio_2c2c2c2c2c.mp3" type="audio/mpeg">
+</audio>
+<button class="music" id="musicBtn" onclick="toggleMusic()">🎵</button>
+
+<!-- COVER -->
+<section class="cover" id="cover">
+  <small>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</small>
+  <p class="serif" style="margin-top:16px;letter-spacing:3px;font-size:13px">THE WEDDING OF</p>
+  <h1>Muhammad<br><span>Shahabas</span>&<span>Ayisha</span>Marva</h1>
+  <div class="divider"></div>
+  <p class="serif" style="letter-spacing:4px">09 . 01 . 2027 &nbsp;|&nbsp; SATURDAY</p>
+  <p style="font-size:13px;margin-top:10px;color:#888">Puzhayoram Auditorium, Chaniyamkadavu</p>
+  <div class="date-box">SAVE THE DATE</div>
+  <button class="btn" onclick="openInvite()">OPEN INVITATION 💌</button>
+  <p style="font-size:12px;color:#999;margin-top:14px">Tap to open • Music will play</p>
+</section>
+
+<!-- MAIN -->
+<div id="main" class="hidden">
+
+<section class="center">
+  <div class="flower">🌸 🌿 🌸</div>
+  <p class="badge">With the blessings of Allah</p>
+  <h2 style="font-size:48px;margin-top:12px">We Are Getting Married!</h2>
+  <div class="divider"></div>
+  <p class="serif" style="font-size:18px;line-height:1.6">And We created you in pairs<br><span style="font-size:13px;color:#999">— Surah An-Naba 78:8</span></p>
+</section>
+
+<section>
+  <div class="card">
+    <p class="badge">THE GROOM</p>
+    <div class="couple-names" style="margin-top:14px">Muhammad<br>Shahabas</div>
+    <p class="parents">S/o Ismail & Zeenath Ismail</p>
+    <div class="divider"></div>
+    <p class="badge">THE BRIDE</p>
+    <div class="couple-names" style="margin-top:14px">Ar. Ayisha<br>Marva</div>
+    <p class="parents">D/o Late Basheer & Sameera Basheer</p>
+  </div>
+</section>
+
+<section class="center">
+  <p class="badge">COUNTING DOWN TO OUR BIG DAY</p>
+  <div class="count">
+    <div><b id="d">00</b><span>DAYS</span></div>
+    <div><b id="h">00</b><span>HOURS</span></div>
+    <div><b id="m">00</b><span>MINS</span></div>
+    <div><b id="s">00</b><span>SECS</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <p class="badge">WHEN & WHERE</p>
+    <h2 style="font-size:42px;margin:10px 0">Saturday</h2>
+    <p class="serif" style="font-size:26px;letter-spacing:2px">09 JANUARY 2027</p>
+    <div class="divider"></div>
+    <p class="venue">🕓 4:00 PM Onwards<br><b>Puzhayoram Auditorium</b><br>Chaniyamkadavu</p>
+    <br>
+    <a class="btn-outline" href="https://www.google.com/maps/search/?api=1&query=Puzhayoram+Auditorium+Chaniyamkadavu" target="_blank">📍 VIEW ON GOOGLE MAPS</a>
+  </div>
+</section>
+
+<section>
+  <div class="dua">
+    <p>بَارَكَ اللهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+    <p style="font-size:15px;margin-top:16px;opacity:.9">"Barakallahu laka wa baraka alaika wa jama'a bainakuma fee khair"<br>May Allah bless you and bring you together in goodness.</p>
+  </div>
+</section>
+
+<section class="center">
+  <p class="badge">YOUR PRESENCE IS THE GREATEST GIFT</p>
+  <h2 style="font-size:44px;margin-top:10px">Will You Join Us?</h2>
+  <p style="font-size:14px;color:#777;margin-top:8px">Please confirm your presence, we would love to celebrate with you.</p>
+  <div class="card" style="text-align:left">
+    <input id="guestName" placeholder="Your Name">
+    <input id="guestCount" placeholder="No. of Guests" type="number">
+    <button class="btn" style="width:100%;margin-top:10px" onclick="sendRSVP()">CONFIRM ON WHATSAPP 💬</button>
+  </div>
+  <p style="font-size:12px;color:#aaa;margin-top:20px">Shahabas & Ayisha • 09.01.2027<br>Made with 🤍 & Dua</p>
+</section>
+
+</div>
+
+<script>
+const song = document.getElementById('song');
+const musicBtn = document.getElementById('musicBtn');
+let playing = false;
+function openInvite(){
+  document.getElementById('cover').style.display='none';
+  document.getElementById('main').classList.remove('hidden');
+  musicBtn.style.display='block';
+  song.play().then(()=>{playing=true; musicBtn.innerHTML='⏸️';}).catch(()=>{});
+  window.scrollTo(0,0);
+}
+function toggleMusic(){
+  if(playing){ song.pause(); musicBtn.innerHTML='🎵'; playing=false; }
+  else{ song.play(); musicBtn.innerHTML='⏸️'; playing=true; }
+}
+function sendRSVP(){
+  const name = document.getElementById('guestName').value || 'Guest';
+  const count = document.getElementById('guestCount').value || '1';
+  const msg = encodeURIComponent(`Assalamu Alaikum! I'm ${name}. I will attend Shahabas & Ayisha's wedding on 09 Jan 2027. Guests: ${count} 🤍`);
+  window.open(`https://wa.me/919999999999?text=${msg}`, '_blank');
+}
+const target = new Date('2027-01-09T16:00:00').getTime();
+setInterval(()=>{
+  const now = new Date().getTime(); let diff = target - now;
+  if(diff<0) diff=0;
+  document.getElementById('d').innerText = Math.floor(diff/86400000);
+  document.getElementById('h').innerText = Math.floor(diff%86400000/3600000);
+  document.getElementById('m').innerText = Math.floor(diff%3600000/60000);
+  document.getElementById('s').innerText = Math.floor(diff%60000/1000);
+},1000);
+</script>
+</body>
+</html>
